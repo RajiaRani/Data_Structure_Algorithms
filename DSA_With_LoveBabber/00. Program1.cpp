@@ -361,7 +361,7 @@ void printCountingEachLine(int n){
         cout<<endl;
         i+=1;
     }
-}
+} 
 
 int main()
 {
@@ -390,7 +390,7 @@ int main()
     // printEndOfTheMatrix(n);
     // printStartFromStarting(n);
     // printReverseStartingStart(n);
+    // printCountingEachLine(n);
 
-    printCountingEachLine(n);
     return 0;
 }
