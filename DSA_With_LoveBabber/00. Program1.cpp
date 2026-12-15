@@ -17,6 +17,12 @@ void printForward(int n)
     }
 }
 
+
+
+
+
+
+
 // Prints n ... 3 2 1 in every row
 void printReverse(int n)
 {
